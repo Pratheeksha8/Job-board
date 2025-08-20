@@ -1,0 +1,155 @@
+/* === Updated JobDetail.css for professional layout and alignment === */
+
+/* Root wrapper */
+.jd-root {
+  display: flex;
+  justify-content: center;
+  padding: 40px 20px;
+  background: linear-gradient(135deg, #f0f4ff, #e8f6ff);
+  background-image: radial-gradient(rgba(0, 0, 0, 0.03) 1px, transparent 1px);
+  background-size: 20px 20px;
+  min-height: 100vh; /* full viewport height */
+  box-sizing: border-box;
+}
+
+/* Card */
+.jd-card {
+  background: #fff;
+  color: #0f172a;
+  border-radius: 12px;
+  padding: 32px 36px;
+  max-width: 760px;
+  width: 100%;
+  box-shadow: 0 10px 30px rgba(2, 6, 23, 0.08);
+  transition: transform 0.18s ease, box-shadow 0.18s ease;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  box-sizing: border-box;
+}
+
+.jd-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 16px 40px rgba(2, 6, 23, 0.12);
+}
+
+/* Header section */
+.jd-card > header {
+  border-bottom: 1px solid #e2e8f0; /* subtle divider */
+  padding-bottom: 16px;
+  margin-bottom: 20px;
+}
+
+.jd-title {
+  font-size: 28px;
+  margin: 0 0 8px 0;
+  color: #0b2545;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.jd-company,
+.jd-location,
+.jd-postedby {
+  margin: 4px 0;
+  color: #1f6feb;
+  font-weight: 600;
+  font-size: 16px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.jd-location,
+.jd-postedby {
+  color: #6b7280;
+  font-weight: 500;
+  font-size: 15px;
+}
+
+/* Description */
+.jd-description {
+  font-size: 16px;
+  color: #374151;
+  line-height: 1.6;
+  white-space: pre-wrap; /* preserve newlines */
+  word-wrap: break-word;
+}
+
+/* Meta info */
+.jd-meta {
+  font-size: 14px;
+  color: #6b7280;
+  margin-top: 12px;
+  font-style: italic;
+}
+
+/* Buttons container */
+.jd-button-group {
+  display: flex;
+  gap: 14px;
+  flex-wrap: wrap;
+  margin-top: 30px;
+  justify-content: flex-start;
+}
+
+/* Buttons */
+.jd-apply,
+.jd-back {
+  padding: 12px 26px;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  border: none;
+  min-width: 120px;
+  transition: background-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+/* Primary Apply button */
+.jd-apply {
+  background: linear-gradient(135deg, #0ea5e9, #0369a1);
+  color: #fff;
+  box-shadow: 0 8px 20px rgba(3, 105, 161, 0.14);
+}
+.jd-apply:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 26px rgba(3, 105, 161, 0.25);
+}
+
+/* Secondary Back button */
+.jd-back {
+  background: transparent;
+  color: #0369a1;
+  border: 1.5px solid rgba(3, 105, 161, 0.3);
+}
+.jd-back:hover {
+  background: rgba(3, 105, 161, 0.08);
+}
+
+/* Loading text */
+.jd-loading {
+  text-align: center;
+  padding: 60px;
+  color: #475569;
+  font-size: 18px;
+}
+
+/* Responsive tweaks */
+@media (max-width: 600px) {
+  .jd-card {
+    padding: 24px 20px;
+  }
+  .jd-title {
+    font-size: 22px;
+  }
+  .jd-apply,
+  .jd-back {
+    width: 100%;
+    min-width: unset;
+    text-align: center;
+  }
+  .jd-button-group {
+    justify-content: center;
+  }
+}

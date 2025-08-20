@@ -1,0 +1,35 @@
+
+.job-list-header {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.job-list-title {
+  font-size: 32px;
+  font-weight: bold;
+  color:hotpink;
+}
+
+.job-list-tagline {
+  font-size: 18px;
+  color:white;
+  margin-top: 5px;
+}
+
+.searchInput {
+  width: 100%;
+  max-width: 360px;
+  padding: 8px 12px;
+  font-size: 16px;
+  border: 1.5px solid #ccc;
+  border-radius: 8px;
+  margin-top: 12px;
+  margin-bottom: 24px;
+  transition: border-color 0.3s ease;
+}
+
+.searchInput:focus {
+  outline: none;
+  border-color: #1f6feb;
+  box-shadow: 0 0 5px rgba(31, 111, 235, 0.5);
+}

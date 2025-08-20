@@ -1,0 +1,138 @@
+body{
+  background-color: black;
+   font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.head {
+  position: relative;               /* Parent context for absolute children */
+  background-color: #1e1e2f;
+  color:white;
+  padding: 10px 0;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 60px;
+}
+
+.register-btn {
+  position: absolute;
+  top: 10px;    /* From top */
+  left: 10px;   /* From left */
+  background-color: white;
+  border: none;
+  padding: 8px 12px;
+  font-weight: bold;
+  cursor: pointer;
+  color: #333;
+  border-radius: 5px;
+}
+
+.h-container {
+  padding: 30px;
+  max-width: 400px; /* Add this line */
+  margin:70px  auto; /* Center the box horizontally */
+  background-color: #f4f4f4;
+
+  box-shadow: 0 0 0 2px rgba(0,0,0,0.1);
+  text-align: center;
+  
+  margin-top: 70px;
+  border-radius: 10px;
+   font-family: 'Playfair Display', serif;
+font-weight: 300;
+  
+}
+
+
+.h-container h1 {
+  color: #12078b;
+  font-size: 32px;
+}
+
+.h-container p {
+  font-size: 18px;
+  color: #333;
+}
+.box{
+  color:#00ffcc;
+ text-align: center;
+}
+.box h2 {
+  font-size: 24px;
+  margin: 10px;
+  text-shadow: 1px 1px 5px #00ffee;
+}
+
+
+.lst {
+  width: 100%;
+  overflow: hidden;
+  background: transparent;
+  position: relative;
+  height: 80px; /* Set height to prevent layout jump */
+}
+
+.marquee {
+  display: inline-block;
+  white-space: nowrap;
+  animation: scroll 30s linear  infinite;
+  position: absolute;
+  will-change: transform;
+}
+
+.marquee h3 {
+  display: inline-block;
+  margin-right: 150px; /* tab-like spacing */
+  color: white;
+  font-size: 20px;
+}
+
+/* Start from full right edge to full left */
+@keyframes scroll {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-100%);
+  }
+}
+.lstng{
+color:white;
+    background: linear-gradient(to right, #1e90ff, #ff6347);
+padding:20px;
+border:3px solid blue;
+border-radius: 19px;
+margin:20px;
+box-shadow: 0 0 0 2px rgba(219, 228, 230, 0.1);
+transition: transform 0.3s, box-shadow 0.3s;
+}
+.lstng:hover{
+  transform: translateY(-5px);
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.6);
+}
+.lstng h4{
+ text-align: center;
+ color:black;
+   font-size: 24px;
+  margin-bottom: 15px;
+ 
+}
+.lstng ul{
+  list-style: none;
+  text-align: center;
+  justify-content: left;
+   padding: 0;
+  margin: 0;
+}
+.lstng li{
+  cursor: pointer;
+    padding: 8px 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+  transition: background 0.3s;
+}
+.lstng li:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+

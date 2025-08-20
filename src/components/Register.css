@@ -1,0 +1,91 @@
+.register-container {
+  background: linear-gradient(to right, #1e90ff, #ff6347);
+  border-radius: 20px;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+  width: 350px;
+  margin: 60px auto;
+  padding: 30px 25px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  text-align: center;
+}
+
+.register-container h2 {
+  margin-bottom: 25px;
+  color: #333;
+}
+
+.register-container input,
+.register-container select {
+  width: 100%;
+  padding: 12px;
+  border-top:none;
+  border-left:none;
+  border-right:none;
+  margin-bottom: 18px;
+ border-bottom-color: #110503;
+  background: linear-gradient(to right, #1e90ff, #ff6347);
+  border-radius: 10px;
+  font-size: 16px;
+  
+  box-sizing: border-box;
+}
+
+::placeholder{
+  color:black;
+}
+.register-container button {
+  width: 100%;
+  padding: 12px;
+  background-color: #093cd6;
+  color: white;
+  border: none;
+  font-size: 16px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.register-container button:hover {
+  background-color: #0056b3;
+}
+
+.error-message {
+  background-color: #ffe6e6;
+  color: #b30000;
+  padding: 10px 12px;
+  margin-bottom: 18px;
+  border-radius: 8px;
+  font-weight: 500;
+  text-align: left;
+}
+.success-message {
+  color: green;
+  background-color: #e6ffe6;
+  border: 1px solid green;
+  padding: 10px;
+  margin-bottom: 15px;
+  border-radius: 5px;
+  text-align: center;
+}
+
+
+.input-group {
+  position: relative;
+
+}
+
+.input-group i {
+  position: absolute;
+  top: 20px;
+  left: 10px;
+  transform: translateY(-50%);
+  color:black;
+}
+
+.input-group input,
+.input-group select {
+  width: 100%;
+  padding: 10px 10px 10px 35px; /* add left padding for icon */
+  
+}
+
